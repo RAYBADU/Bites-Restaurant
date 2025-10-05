@@ -13,7 +13,7 @@
       referrerpolicy="no-referrer"
     />
   </head>
-  <body>
+  <body id="body" class="">
     <nav
       class="bg-[#fffcf7] flex justify-between items-center px-5 py-5 h-14 shadow-md"
     >
@@ -138,7 +138,7 @@
           <div class="flex justify-between space-x-30">
             <p class="text-2xl text-[#654d4f] font-semibold">$35.00</p>
             <button
-              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2 cursor-pointer hover:bg-[#ecc054] hover:text-white hover:border-0 transition add-to-cart"
             >
               Add To Cart
             </button>
@@ -163,7 +163,7 @@
           <div class="flex justify-between space-x-30">
             <p class="text-2xl text-[#654d4f] font-semibold">$55.00</p>
             <button
-              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2 cursor-pointer hover:bg-[#ecc054] hover:text-white hover:border-0 transition add-to-cart"
             >
               Add To Cart
             </button>
@@ -188,7 +188,7 @@
           <div class="flex justify-between space-x-30">
             <p class="text-2xl text-[#654d4f] font-semibold">$15.00</p>
             <button
-              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2 cursor-pointer hover:bg-[#ecc054] hover:text-white hover:border-0 transition add-to-cart"
             >
               Add To Cart
             </button>
@@ -213,7 +213,7 @@
           <div class="flex justify-between space-x-30">
             <p class="text-2xl text-[#654d4f] font-semibold">$23.00</p>
             <button
-              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2 cursor-pointer hover:bg-[#ecc054] hover:text-white hover:border-0 transition add-to-cart"
             >
               Add To Cart
             </button>
@@ -238,7 +238,7 @@
           <div class="flex justify-between space-x-30">
             <p class="text-2xl text-[#654d4f] font-semibold">$85.00</p>
             <button
-              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2 cursor-pointer hover:bg-[#ecc054] hover:text-white hover:border-0 transition add-to-cart"
             >
               Add To Cart
             </button>
@@ -262,7 +262,7 @@
           <div class="flex justify-between space-x-30">
             <p class="text-2xl text-[#654d4f] font-semibold">$10.00</p>
             <button
-              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2 cursor-pointer hover:bg-[#ecc054] hover:text-white hover:border-0 transition add-to-cart"
             >
               Add To Cart
             </button>
@@ -273,7 +273,7 @@
 
     <!-- Second section -->
 
-    <section class="bg-[#fffcf7] py-5 mt-4">
+    <section class="bg-[#fffcf7] py-5 mt-4" id="about-section">
       <p class="text-center text-[min(6vw,60px)] font-semibold">About Us</p>
       <div class="grid place-items-center md:grid-cols-2 container mx-auto">
         <img
@@ -285,16 +285,107 @@
           <p class="text-3xl font-semibold max-md:py-4">
             Where Flavor Lives, Passion for Great Taste
           </p>
-          <p class="mt-2 text-gray-800 ">
+          <p class="mt-2 text-gray-800">
             We’re passionate about serving delicious, freshly made meals that
             bring people together. From sizzling shawarma to cheesy pizzas,
             crispy fries, flavorful fried rice, and hearty burgers, our menu is
             crafted to satisfy every craving. At our core, it’s all about great
             taste, quality ingredients, and making every bite unforgettable.
           </p>
+          <div class="container mt-5 space-y-2">
+            <div class="services">
+              <i class="fa-solid fa-mobile-screen text-3xl text-green-400"></i>
+              <span>Online Order</span>
+            </div>
+            <div class="services">
+              <i class="fa-solid fa-truck text-3xl text-red-400"></i>
+              <span>24/7 Service</span>
+            </div>
+            <div class="services">
+              <i class="fa-solid fa-fire-burner text-3xl text-orange-400"></i>
+              <span>Clean Kitchen</span>
+            </div>
+          </div>
+          <button
+            class="mt-10 bg-[#ecc054] hover:opacity-[0.8] transition rounded-full px-2 py-2 cursor-pointer"
+          >
+            About Us
+          </button>
         </div>
       </div>
     </section>
+
+    <!-- Customer Review section -->
+
+    <section class="py-5 bg-white mx-auto">
+      <p class="text-center text-3xl max-md:text-2xl font-semibold">
+        What Our Customers Say
+      </p>
+
+      <div class="grid px-2 mt-5 place-items-center md:grid-cols-3 gap-4">
+        <div
+          class="card bg-[#fffcf7] font-[poppins] p-4 max-w-md max-md:max-w-sm shadow-md"
+        >
+          <p>
+            "The big burger lives up to its name! It's loaded with a juicy
+            patty, melted cheese, fresh veggies, and just the right amount of
+            sauces. I could barely finish it because of how big it was, but the
+            taste was so satisfying. Definitely a must-try if you love burgers."
+          </p>
+          <img src="Ray.png" alt="" class="size-12 rounded-full mt-2" />
+          <p class="mt-1 text-[#654d4f] font-semibold">Raymond</p>
+        </div>
+        <div
+          class="card bg-[#fffcf7] font-[poppins] p-4 max-w-md max-md:max-w-sm shadow-md"
+        >
+          <p>
+            ""I ordered fried rice and was blown away by how flavorful it was.
+            The rice was fluffy, the seasoning was spot on, and the mix of
+            veggies and eggs made it feel like a complete meal. Portion sizes
+            are generous too, so you definitely get value for your money."
+          </p>
+          <img src="Ray.png" alt="" class="size-12 rounded-full mt-2" />
+          <p class="mt-1 text-[#654d4f] font-semibold">Badu</p>
+        </div>
+        <div
+          class="card bg-[#fffcf7] font-[poppins] p-4 max-w-md max-md:max-w-sm shadow-md"
+        >
+          <p>
+            "Not only is the food delicious, but the service is also excellent.
+            The staff are friendly, and the food always comes out hot and fresh.
+            The fries are hands-down the best I’ve had—crispy on the outside,
+            fluffy inside, and seasoned just right. Highly recommended!"
+          </p>
+          <img src="Ray.png" alt="" class="size-12 rounded-full mt-2" />
+          <p class="mt-1 text-[#654d4f] font-semibold">Afrani</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal UI for confirmation -->
+    <div class="fixed inset-0 bg-black opacity-70  hidden " id="modal">
+      <div
+        class="card w-[30rem] max-md:w-[20rem] bg-white  px-4 py-10 shadow-md absolute top-1/2 left-1/2 transform -translate-1/2 font-[poppins] rounded-md "
+      >
+        <button class="text-4xl relative float-right top-0 cursor-pointer" id="close-modal">
+          &times
+        </button>
+        <p class="text-3xl font-semibold mt-5">Item Added!</p>
+        <p class="mt-2">
+          <i class="fa-solid fa-circle-check text-green-500"></i>
+          <span>Delicious Choice!</span>
+        </p>
+        <p class="py-2">Your food has been added to your cart</p>
+        <div class="flex justify-center mt-2">
+          <button
+            class="bg-[#ecc054] px-2 py-2 rounded-md cursor-pointer hover:opacity-80 transition" id="continue-shopping"
+          >
+            Continue Shopping
+          </button>
+        </div>
+      </div>
+    </div>
+
     <script src="app.js"></script>
   </body>
 </html>
