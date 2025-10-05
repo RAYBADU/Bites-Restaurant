@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PROJECT</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav
+      class="bg-[#fffcf7] flex justify-between items-center px-5 py-5 h-14 shadow-md"
+    >
+      <div class="logo cursor-pointer">
+        <i class="fa-solid fa-bowl-food text-3xl"></i>
+        <span class="font-semibold text-3xl">Bites</span>
+      </div>
+      <ul class="flex space-x-5 items-center max-md:hidden">
+        <li class="hover:text-gray-500 transition"><a href="#">About Us</a></li>
+        <li class="hover:text-gray-500 transition"><a href="#">Menu </a></li>
+        <li class="hover:text-gray-500 transition"><a href="#">Reviews</a></li>
+        <li class="hover:text-gray-500 transition"><a href="#">Blog </a></li>
+        <li class="hover:text-gray-500 transition">
+          <a href="#">Contacts </a>
+        </li>
+        <button
+          class="bg-[#ecc054] px-2 py-2 rounded-full cursor-pointer hover:opacity-[0.8] transition"
+        >
+          Reserve Table
+        </button>
+      </ul>
+      <!-- Hamburger Icon -->
+      <div class="md:hidden">
+        <i class="fa-solid fa-bars text-xl cursor-pointer" id="hamburger"></i>
+      </div>
+    </nav>
+    <!-- end of navbar -->
+    <!-- Navbar Menu -->
+    <div class="bg-red-500" id="#">
+      <ul
+        class="bg-[#fffcf7] space-y-5 items-center hidden fixed text-center inset-0 top-0 py-20"
+        id="menu"
+      >
+        <!-- close btn -->
+        <button class="cursor-pointer absolute top-5 right-5" id="close-btn">
+          ❌
+        </button>
+        <div
+          class="logo flex justify-center items-center text-2xl space-x-2 cursor-pointer"
+        >
+          <i class="fa-solid fa-bowl-food text-3xl"></i>
+          <span class="text-3xl font-semibold">Bites</span>
+        </div>
+
+        <li class="hover:text-gray-500 transition"><a href="#">About Us</a></li>
+        <li class="hover:text-gray-500 transition"><a href="#">Menu </a></li>
+        <li class="hover:text-gray-500 transition"><a href="#">Reviews</a></li>
+        <li class="hover:text-gray-500 transition"><a href="#">Blog </a></li>
+        <li class="hover:text-gray-500 transition">
+          <a href="#">Contacts </a>
+        </li>
+        <button
+          class="bg-[#ecc054] px-2 py-1 rounded-full cursor-pointer hover:opacity-[0.8] transition"
+        >
+          Reserve Table
+        </button>
+      </ul>
+    </div>
+    <!-- Landing Page Section -->
+    <section class="h-auto bg-[#fffcf7] px-5 py-10 pb-5">
+      <div class="container mx-auto grid md:grid-cols-2 place-items-center">
+        <div class="typo">
+          <p class="text-[min(6vw,70px)] font-semibold">
+            We Serve <br />
+            The Best You Love
+          </p>
+          <p class="text-gray-500 mt-4 sm:text-sm md:text-lg">
+            This is a type of restaurant which typically serves food and drinks,
+            in addition to light refreshments such as baked goods or snacks. The
+            term comes from the rench word meaning food
+          </p>
+          <div class="buttons mt-5 space-x-4">
+            <button
+              class="bg-[#ecc054] px-2 py-2 rounded-full cursor-pointer hover:opacity-[0.8] transition shadow-md"
+            >
+              Explore Food
+            </button>
+            <button
+              class="bg-white ring rounded-full px-2 py-2 ring-[#ecc054] cursor-pointer hover:opacity-[0.8] transition shadow-md"
+            >
+              <i class="fa-solid fa-magnifying-glass"></i>Search
+            </button>
+          </div>
+        </div>
+        <!-- Food image -->
+        <div>
+          <img
+            src="jollof-removebg-preview.png"
+            alt=""
+            class="w-full max-md:py-10"
+          />
+        </div>
+      </div>
+      <div class="container mx-auto flex items-center justify-between">
+        <p class="text-[min(4vw,40px)] font-semibold py-10">Popular Dishes</p>
+        <div class="flex space-x-5">
+          <i
+            class="fa-solid fa-arrow-left text-2xl py-1 ring rounded-full cursor-pointer hover:opacity-[0.8] transition"
+          ></i>
+          <i
+            class="fa-solid fa-arrow-right text-2xl py-1 ring rounded-full bg-[#ecc054] cursor-pointer hover:opacity-[0.8] transition"
+          ></i>
+        </div>
+      </div>
+      <!-- cards container -->
+      <div
+        class="dishes grid place-items-center md:grid-cols-2 lg:grid-cols-3 gap-4"
+      >
+        <!-- cards -->
+        <!-- Pasta card -->
+        <div
+          class="card bg-white max-w-sm shadow-md rounded-lg text-center place-items-center space-y-3 p-2"
+        >
+          <img src="pasta-removebg-preview.png" alt="" class="w-80" />
+          <p class="text-[#654d4f] font-bold text-2xl">Pasta</p>
+          <div class="flex justify-center text-yellow-500">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>Pasta is a type of food typically made from an unleavened dough</p>
+          <div class="flex justify-between space-x-30">
+            <p class="text-2xl text-[#654d4f] font-semibold">$35.00</p>
+            <button
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+            >
+              Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Sharwama card -->
+        <div
+          class="card bg-white max-w-sm shadow-md rounded-lg text-center place-items-center space-y-3 p-2"
+        >
+          <img src="sharwama.jpg" alt="" class="w-62" />
+          <p class="text-[#654d4f] font-bold text-2xl">Sharwama</p>
+          <div class="flex justify-center text-yellow-500">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>
+            Tender, spiced meat wrapped in soft flatbread with fresh veggies and
+            creamy sauces, bursting with bold Middle Eastern flavor.
+          </p>
+          <div class="flex justify-between space-x-30">
+            <p class="text-2xl text-[#654d4f] font-semibold">$55.00</p>
+            <button
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+            >
+              Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Fries card -->
+        <div
+          class="card bg-white max-w-sm shadow-md rounded-lg text-center place-items-center space-y-3 p-2"
+        >
+          <img src="fries-removebg-preview.png" alt="" class="w-64" />
+          <p class="text-[#654d4f] font-bold text-2xl">Fries</p>
+          <div class="flex justify-center text-yellow-500">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>
+            Golden, crispy potato sticks seasoned to perfection, served hot and
+            irresistibly crunchy.
+          </p>
+          <div class="flex justify-between space-x-30">
+            <p class="text-2xl text-[#654d4f] font-semibold">$15.00</p>
+            <button
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+            >
+              Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Pizza card -->
+
+        <div
+          class="card bg-white max-w-sm shadow-md rounded-lg text-center place-items-center space-y-3 p-2"
+        >
+          <img src="pizza.png" alt="" class="w-60" />
+          <p class="text-[#654d4f] font-bold text-2xl">Pasta</p>
+          <div class="flex justify-center text-yellow-500">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>
+            A crispy baked crust topped with rich tomato sauce, gooey cheese,
+            and your favorite toppings, perfect for any craving.
+          </p>
+          <div class="flex justify-between space-x-30">
+            <p class="text-2xl text-[#654d4f] font-semibold">$23.00</p>
+            <button
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+            >
+              Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Burger card -->
+        <div
+          class="card bg-white max-w-sm shadow-md rounded-lg text-center place-items-center space-y-3 p-2"
+        >
+          <img src="burger.png" alt="" class="w-80" />
+          <p class="text-[#654d4f] font-bold text-2xl">Big Burger</p>
+          <div class="flex justify-center text-yellow-500">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>
+            A juicy, stacked patty loaded with fresh veggies, melted cheese, and
+            sauces, built to satisfy big appetites.
+          </p>
+          <div class="flex justify-between space-x-30">
+            <p class="text-2xl text-[#654d4f] font-semibold">$85.00</p>
+            <button
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+            >
+              Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Rice card -->
+        <div
+          class="card bg-white max-w-sm shadow-md rounded-lg text-center place-items-center space-y-3 p-2"
+        >
+          <img src="fried rice.png" alt="" class="w-58" />
+          <p class="text-[#654d4f] font-bold text-2xl">Fried Rice</p>
+          <div class="flex justify-center text-yellow-500">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>
+            Fluffy rice stir-fried with vegetables, eggs, and savory spices, a
+            satisfying classic in every bite
+          </p>
+          <div class="flex justify-between space-x-30">
+            <p class="text-2xl text-[#654d4f] font-semibold">$10.00</p>
+            <button
+              class="border-1 border-yellow-600 bg-white-500 rounded-full px-2 py-2"
+            >
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Second section -->
+
+    <section class="bg-[#fffcf7] py-5 mt-4">
+      <p class="text-center text-[min(6vw,60px)] font-semibold">About Us</p>
+      <div class="grid place-items-center md:grid-cols-2 container mx-auto">
+        <img
+          src="Gemini_Generated_Image_dai3x7dai3x7dai3.png"
+          alt=""
+          class="w-100 max-md:w-80"
+        />
+        <div class="typo px-5">
+          <p class="text-3xl font-semibold max-md:py-4">
+            Where Flavor Lives, Passion for Great Taste
+          </p>
+          <p class="mt-2 text-gray-800 ">
+            We’re passionate about serving delicious, freshly made meals that
+            bring people together. From sizzling shawarma to cheesy pizzas,
+            crispy fries, flavorful fried rice, and hearty burgers, our menu is
+            crafted to satisfy every craving. At our core, it’s all about great
+            taste, quality ingredients, and making every bite unforgettable.
+          </p>
+        </div>
+      </div>
+    </section>
+    <script src="app.js"></script>
+  </body>
+</html>
