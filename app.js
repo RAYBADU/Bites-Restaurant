@@ -17,12 +17,15 @@ closeBtn.addEventListener("click", () => {
 cartButtons.forEach((button) => {
   button.addEventListener("click", () => {
     modal.classList.remove("hidden");
+    body.style.overflow  = "hidden"
   });
 });
 
 closeModalBtn.addEventListener("click", () => {
   modal.classList.add("hidden");
+  body.style.overflow = "auto"
 });
 continueShoppingBtn.addEventListener("click", () => {
   modal.classList.add("hidden");
+  body.style.overflow = "auto"
 });
